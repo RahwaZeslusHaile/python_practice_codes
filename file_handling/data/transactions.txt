@@ -1,0 +1,428 @@
+FINSTREAM TRANSACTION HISTORY
+========================================
+Account: ACC-1001
+Currency: USD
+Generated: 2026-12-19
+
+TRANSACTIONS
+========================================
+
+Transaction ID: TXN-0001
+Ticker: AAPL
+Quantity: 10
+Price: 180.50
+Timestamp: 2026-12-01 09:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0002
+Ticker: MSFT
+Quantity: 5
+Price: 420.00
+Timestamp: 2026-12-01 10:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0003
+Ticker: GOOGL
+Quantity: 8
+Price: 190.00
+Timestamp: 2026-12-02 11:45:00
+Status: COMPLETED
+
+Transaction ID: TXN-0004
+Ticker: TSLA
+Quantity: 3
+Price: 350.00
+Timestamp: 2026-12-02 14:20:00
+Status: PENDING
+
+Transaction ID: TXN-0005
+Ticker: NVDA
+Quantity: 12
+Price: 145.75
+Timestamp: 2026-12-03 08:45:00
+Status: COMPLETED
+
+Transaction ID: TXN-0006
+Ticker: AMZN
+Quantity: 7
+Price: 220.30
+Timestamp: 2026-12-03 12:10:00
+Status: COMPLETED
+
+Transaction ID: TXN-0007
+Ticker: META
+Quantity: 4
+Price: 610.00
+Timestamp: 2026-12-04 09:30:00
+Status: FAILED
+
+Transaction ID: TXN-0008
+Ticker: AAPL
+Quantity: 15
+Price: 182.25
+Timestamp: 2026-12-04 15:45:00
+Status: COMPLETED
+
+Transaction ID: TXN-0009
+Ticker: MSFT
+Quantity: 9
+Price: 425.50
+Timestamp: 2026-12-05 10:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0010
+Ticker: NVDA
+Quantity: 6
+Price: 148.20
+Timestamp: 2026-12-05 13:15:00
+Status: PENDING
+
+Transaction ID: TXN-0011
+Ticker: GOOGL
+Quantity: 11
+Price: 192.40
+Timestamp: 2026-12-06 09:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0012
+Ticker: TSLA
+Quantity: 5
+Price: 355.80
+Timestamp: 2026-12-06 11:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0013
+Ticker: AMZN
+Quantity: 3
+Price: 218.90
+Timestamp: 2026-12-07 14:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0014
+Ticker: META
+Quantity: 8
+Price: 620.50
+Timestamp: 2026-12-07 16:20:00
+Status: COMPLETED
+
+Transaction ID: TXN-0015
+Ticker: AAPL
+Quantity: 20
+Price: 179.80
+Timestamp: 2026-12-08 08:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0016
+Ticker: MSFT
+Quantity: 4
+Price: 430.25
+Timestamp: 2026-12-08 12:45:00
+Status: FAILED
+
+Transaction ID: TXN-0017
+Ticker: NVDA
+Quantity: 10
+Price: 150.00
+Timestamp: 2026-12-09 09:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0018
+Ticker: GOOGL
+Quantity: 6
+Price: 195.75
+Timestamp: 2026-12-09 13:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0019
+Ticker: TSLA
+Quantity: 2
+Price: 360.40
+Timestamp: 2026-12-10 10:15:00
+Status: PENDING
+
+Transaction ID: TXN-0020
+Ticker: AMZN
+Quantity: 9
+Price: 225.60
+Timestamp: 2026-12-10 15:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0021
+Ticker: META
+Quantity: 5
+Price: 625.00
+Timestamp: 2026-12-11 09:45:00
+Status: COMPLETED
+
+Transaction ID: TXN-0022
+Ticker: AAPL
+Quantity: 7
+Price: 181.10
+Timestamp: 2026-12-11 11:20:00
+Status: COMPLETED
+
+Transaction ID: TXN-0023
+Ticker: MSFT
+Quantity: 12
+Price: 428.90
+Timestamp: 2026-12-12 08:50:00
+Status: COMPLETED
+
+Transaction ID: TXN-0024
+Ticker: NVDA
+Quantity: 4
+Price: 152.30
+Timestamp: 2026-12-12 14:40:00
+Status: COMPLETED
+
+Transaction ID: TXN-0025
+Ticker: GOOGL
+Quantity: 15
+Price: 198.20
+Timestamp: 2026-12-13 10:30:00
+Status: FAILED
+
+Transaction ID: TXN-0026
+Ticker: TSLA
+Quantity: 6
+Price: 365.00
+Timestamp: 2026-12-13 13:10:00
+Status: COMPLETED
+
+Transaction ID: TXN-0027
+Ticker: AMZN
+Quantity: 11
+Price: 228.40
+Timestamp: 2026-12-14 09:25:00
+Status: COMPLETED
+
+Transaction ID: TXN-0028
+Ticker: META
+Quantity: 3
+Price: 630.75
+Timestamp: 2026-12-14 12:30:00
+Status: PENDING
+
+Transaction ID: TXN-0029
+Ticker: AAPL
+Quantity: 13
+Price: 183.50
+Timestamp: 2026-12-15 10:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0030
+Ticker: MSFT
+Quantity: 8
+Price: 432.10
+Timestamp: 2026-12-15 14:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0031
+Ticker: NVDA
+Quantity: 9
+Price: 155.80
+Timestamp: 2026-12-16 08:40:00
+Status: COMPLETED
+
+Transaction ID: TXN-0032
+Ticker: GOOGL
+Quantity: 4
+Price: 200.50
+Timestamp: 2026-12-16 11:55:00
+Status: COMPLETED
+
+Transaction ID: TXN-0033
+Ticker: TSLA
+Quantity: 10
+Price: 370.25
+Timestamp: 2026-12-17 09:10:00
+Status: COMPLETED
+
+Transaction ID: TXN-0034
+Ticker: AMZN
+Quantity: 6
+Price: 230.00
+Timestamp: 2026-12-17 13:45:00
+Status: FAILED
+
+Transaction ID: TXN-0035
+Ticker: META
+Quantity: 12
+Price: 635.20
+Timestamp: 2026-12-18 10:20:00
+Status: COMPLETED
+
+Transaction ID: TXN-0036
+Ticker: AAPL
+Quantity: 5
+Price: 184.75
+Timestamp: 2026-12-18 15:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0037
+Ticker: MSFT
+Quantity: 14
+Price: 435.60
+Timestamp: 2026-12-19 08:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0038
+Ticker: NVDA
+Quantity: 7
+Price: 158.90
+Timestamp: 2026-12-19 10:45:00
+Status: COMPLETED
+
+Transaction ID: TXN-0039
+Ticker: GOOGL
+Quantity: 10
+Price: 202.30
+Timestamp: 2026-12-19 12:30:00
+Status: PENDING
+
+Transaction ID: TXN-0040
+Ticker: TSLA
+Quantity: 4
+Price: 375.50
+Timestamp: 2026-12-19 14:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0041
+Ticker: AMZN
+Quantity: 8
+Price: 232.75
+Timestamp: 2026-12-20 09:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0042
+Ticker: META
+Quantity: 6
+Price: 640.00
+Timestamp: 2026-12-20 11:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0043
+Ticker: AAPL
+Quantity: 9
+Price: 185.20
+Timestamp: 2026-12-21 10:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0044
+Ticker: MSFT
+Quantity: 3
+Price: 438.40
+Timestamp: 2026-12-21 13:45:00
+Status: PENDING
+
+Transaction ID: TXN-0045
+Ticker: NVDA
+Quantity: 15
+Price: 160.25
+Timestamp: 2026-12-22 08:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0046
+Ticker: GOOGL
+Quantity: 7
+Price: 205.60
+Timestamp: 2026-12-22 12:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0047
+Ticker: TSLA
+Quantity: 8
+Price: 380.00
+Timestamp: 2026-12-23 09:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0048
+Ticker: AMZN
+Quantity: 5
+Price: 235.90
+Timestamp: 2026-12-23 14:20:00
+Status: COMPLETED
+
+Transaction ID: TXN-0049
+Ticker: META
+Quantity: 10
+Price: 645.50
+Timestamp: 2026-12-24 10:45:00
+Status: FAILED
+
+Transaction ID: TXN-0050
+Ticker: AAPL
+Quantity: 12
+Price: 186.80
+Timestamp: 2026-12-24 15:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0051
+Ticker: MSFT
+Quantity: 6
+Price: 440.75
+Timestamp: 2026-12-25 09:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0052
+Ticker: NVDA
+Quantity: 11
+Price: 162.40
+Timestamp: 2026-12-25 13:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0053
+Ticker: GOOGL
+Quantity: 5
+Price: 208.10
+Timestamp: 2026-12-26 10:00:00
+Status: COMPLETED
+
+Transaction ID: TXN-0054
+Ticker: TSLA
+Quantity: 9
+Price: 385.25
+Timestamp: 2026-12-26 14:45:00
+Status: COMPLETED
+
+Transaction ID: TXN-0055
+Ticker: AMZN
+Quantity: 13
+Price: 238.60
+Timestamp: 2026-12-27 08:30:00
+Status: COMPLETED
+
+Transaction ID: TXN-0056
+Ticker: META
+Quantity: 7
+Price: 650.00
+Timestamp: 2026-12-27 12:15:00
+Status: COMPLETED
+
+Transaction ID: TXN-0057
+Ticker: AAPL
+Quantity: 4
+Price: 188.25
+Timestamp: 2026-12-28 09:20:00
+Status: COMPLETED
+
+Transaction ID: TXN-0058
+Ticker: MSFT
+Quantity: 10
+Price: 445.30
+Timestamp: 2026-12-28 13:40:00
+Status: COMPLETED
+
+Transaction ID: TXN-0059
+Ticker: NVDA
+Quantity: 8
+Price: 165.75
+Timestamp: 2026-12-29 10:10:00
+Status: COMPLETED
+
+Transaction ID: TXN-0060
+Ticker: GOOGL
+Quantity: 12
+Price: 210.90
+Timestamp: 2026-12-29 15:50:00
+Status: COMPLETED
